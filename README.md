@@ -293,7 +293,7 @@ escritas en DAX.
 |---|---|---|
 | 1. Resumen de ventas | Indicadores clave, ventas mensuales con el mes pico resaltado y top 10 de categorías, con filtros por año, categoría y estado | ✅ Lista |
 | 2. Clientes | Segmentos RFM y su peso en las ventas | ✅ Lista |
-| 3. Logística y satisfacción | Puntualidad de la entrega y calificación | 🚧 Pendiente |
+| 3. Logística y satisfacción | Puntualidad de la entrega y calificación | ✅ Lista|
 
 ### Página 1: Resumen de ventas
 
@@ -307,6 +307,21 @@ escritas en DAX.
 - **Alto valor, una compra** y **Campeones** concentran el **73.6 %** de las ventas.
 - Al hacer clic en un segmento, la tabla, los indicadores y el gráfico de clientes
   recurrentes se filtran para analizarlo en detalle.
+
+### Página 3: Logística y satisfacción
+
+![Dashboard: logística y satisfacción](docs/images/dashboard_logistica.png)
+
+- El **91.9 %** de los pedidos llega a tiempo, el 4.7 % con retraso de 1 a 7 días
+  y el 3.5 % con más de 7 días.
+- La calificación promedio baja de **4.30** (a tiempo) a **3.18** y a **1.73** con
+  retrasos mayores.
+- La puntualidad es alta la mayor parte del periodo (promedio mensual de 93.0 %),
+  con tres caídas marcadas: **noviembre de 2017 (85.7 %)**, **febrero de 2018
+  (84.0 %)** y **marzo de 2018 (78.6 %, el mínimo)**.
+- Noviembre de 2017 coincide con el pico de ventas de Black Friday (hipótesis:
+  la demanda superó la capacidad logística). Los datos no permiten explicar con
+  certeza las caídas de febrero y marzo de 2018.
 
 ## 12. Cómo reproducir el proyecto
 
@@ -342,7 +357,7 @@ escritas en DAX.
 - [x] Análisis de tiempos de entrega y calificaciones
 - [x] Análisis en Python con gráficos (notebooks)
 - [x] Dashboard en Power BI
-- [ ] Conclusiones y recomendaciones de negocio
+- [x] Conclusiones y recomendaciones de negocio
 
 ## 14. Autor
 
