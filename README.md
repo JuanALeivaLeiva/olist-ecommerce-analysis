@@ -292,12 +292,21 @@ escritas en DAX.
 | Página | Contenido | Estado |
 |---|---|---|
 | 1. Resumen de ventas | Indicadores clave, ventas mensuales con el mes pico resaltado y top 10 de categorías, con filtros por año, categoría y estado | ✅ Lista |
-| 2. Clientes | Segmentos RFM y su peso en las ventas | 🚧 En desarrollo |
+| 2. Clientes | Segmentos RFM y su peso en las ventas | ✅ Lista |
 | 3. Logística y satisfacción | Puntualidad de la entrega y calificación | 🚧 Pendiente |
 
 ### Página 1: Resumen de ventas
 
 ![Dashboard: resumen de ventas](docs/images/dashboard_resumen.png)
+
+### Página 2: Clientes y segmentos RFM
+
+![Dashboard: clientes y segmentos RFM](docs/images/dashboard_clientes.png)
+
+- Solo el **3.0 %** de los clientes compró más de una vez.
+- **Alto valor, una compra** y **Campeones** concentran el **73.6 %** de las ventas.
+- Al hacer clic en un segmento, la tabla, los indicadores y el gráfico de clientes
+  recurrentes se filtran para analizarlo en detalle.
 
 ## 12. Cómo reproducir el proyecto
 
